@@ -1,0 +1,7 @@
+# Local speech-to-text. The model downloads once on first use.
+faster-whisper>=1.0
+# YouTube import, only for videos you own or are authorised to process.
+yt-dlp
+# For running the tests.
+pytest
+httpx

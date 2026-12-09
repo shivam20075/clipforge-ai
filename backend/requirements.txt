@@ -1,0 +1,6 @@
+starlette>=0.46
+uvicorn>=0.30
+python-multipart>=0.0.9
+numpy>=1.26
+# 4.x keeps the face detector this app uses in the standard package.
+opencv-python-headless>=4.9,<5

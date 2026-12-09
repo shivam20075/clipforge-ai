@@ -1,0 +1,9 @@
+Inter, Anton, Archivo Black, DM Sans and Lora are distributed under the
+SIL Open Font License 1.1 (https://openfontlicense.org). The files here are
+Latin subsets in WOFF format. Copyright belongs to the respective font authors.
+
+TeX Gyre Chorus (unmodified) is by the GUST e-foundry and distributed under
+the GUST Font License (https://www.gust.org.pl/projects/e-foundry/licenses).
+Great Vibes (SIL OFL) is loaded from Google Fonts when the browser is online.
+
+Poppins (Bold; Latin and Devanagari subset) is by Indian Type Foundry, SIL Open Font License 1.1.

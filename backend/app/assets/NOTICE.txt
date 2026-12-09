@@ -1,0 +1,2 @@
+lbpcascade_frontalface_opencv.xml comes from the OpenCV project (via scikit-image).
+One misspelled XML tag was corrected so that it loads. See the licence header in the OpenCV distribution.
